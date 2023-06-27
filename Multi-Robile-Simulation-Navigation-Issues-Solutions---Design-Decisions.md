@@ -113,3 +113,5 @@ add remapping in rviz2 launch which remaps all the plugins
 4. rviz2 remappings
 
 5. nav2 composition problem  
+
+6. nav2 remappings cmd_vel even with namespace
